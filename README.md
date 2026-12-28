@@ -1,5 +1,7 @@
 # **Voice Chat Mic Indicator**
 
+[![Support me on Boosty](https://img.shields.io/badge/Support_me-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/glam_ardor?utm_source=git&utm_medium=readme&utm_campaign=voice-chat-mic-indicator)
+
 A client-side add-on for Simple Voice Chat that shows a microphone indicator above a player's head while they're talking - even when name tags are hidden.
 
 ## The problem:
@@ -27,3 +29,9 @@ This add-on draws the indicator directly above the talking player's head, comple
 ## Notes:
 
 This is a client-side mod - install it only on the client of anyone who wants to see the indicators. It does not need to be installed on the server, and other players don't need it for you to see their indicators (it's rendered locally from the voice audio you receive).
+
+## Links
+
+This mod is free. If you like it, [support me on Boosty](https://boosty.to/glam_ardor?utm_source=git&utm_medium=readme&utm_campaign=voice-chat-mic-indicator): it helps me keep making new ones. My Figura avatars live there too.
+
+[Boosty](https://boosty.to/glam_ardor?utm_source=git&utm_medium=readme&utm_campaign=voice-chat-mic-indicator) · [Modrinth](https://modrinth.com/user/Glam_Ardor) · [GitHub](https://github.com/GlamArdor) · [Codeberg](https://codeberg.org/Glam_Ardor) · [Discord](https://discord.com/users/276416041188458499)
